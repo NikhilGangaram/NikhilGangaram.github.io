@@ -1,6 +1,6 @@
 ---
 title: "Venn"
-date: "December 25, 2026"
+date: "December 27, 2026"
 ---
 
 ## A Missing Bridge
