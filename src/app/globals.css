@@ -206,6 +206,15 @@
     color: #6b7280;
   }
 
+  .prose img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 2rem auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+  }
+
   .prose table {
     width: 100%;
     border-collapse: collapse;
